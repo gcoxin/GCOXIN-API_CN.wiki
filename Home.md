@@ -20,8 +20,8 @@ GCOXIN API 是交易所面向外部开发者提供的开发接口。
 
 #### 接口访问前缀
 
-- 接口访问前缀：https://api.exchange.gcoxin.com
-- 接口链接请求示例(获取个人资产信息链接)：https://api.exchange.gcoxin.com/api/v1/asset/userAssetInfo
+- 接口访问前缀：https://api.gcoxin.com
+- 接口链接请求示例(获取个人资产信息链接)：https://api.gcoxin.com/api/v1/asset/userAssetInfo
 
 #### 接口规则
 
